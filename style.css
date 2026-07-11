@@ -1,0 +1,133 @@
+*{
+     margin: 0;
+     padding: 0;
+      box-sizing: border-box;  
+      font-family: 'poppins',sans-serif; 
+} 
+header{
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    padding: 30px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100; 
+}
+.logo{
+    color: black;
+    font-size: 2em;
+    cursor: default;
+}
+.logo span{
+    color: red;
+}
+.navigation{
+    margin-left:-300px;
+}
+.navigation a{
+    margin-right: 40px;
+    color: black;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: 500;
+    transition: .3s;
+}
+.navigation a:hover{
+    color:blueviolet;
+}
+.btn-form{
+    color:black;
+    text-decoration: none;
+    padding: 5px 45px;
+    background-color:red ;
+    border-radius: 10px;
+    border: 1px solid black;
+    transition: .3s;
+}
+.btn-form:hover{
+    color:black;
+    background-color: transparent;
+}
+.home{
+    position: relative;
+    width:100%;
+    height:100vh;
+    background-size: cover;
+    background-position: center;
+    display:flex;
+    align-items: center;
+    padding: 30px 100px;
+}
+.content{
+    max-width: 500px;
+    color:black;
+}
+.content h1{
+    font-size: 3em;
+}
+.content h1 span{
+    color: red;
+}
+.content h3{
+    font-size: 2em;
+}
+.content p{
+    padding: 10px 0px 40px 0px ;
+}
+.btn-form{
+    color:black;
+    text-decoration: none;
+    padding: 5px 45px;
+    background-color:red ;
+    border-radius: 10px;
+    border: 1px solid black;
+    transition: .3s;
+}
+.btn-group a:hover:nth-child(1){
+    color: black;
+    background-color: transparent;
+}
+.btn-group a:hover:nth-child(2){
+    color: red;
+    background-color: black;
+}
+.social-icons{
+    position: absolute; 
+     bottom: 50px;
+}
+.social-icons a{
+    display: inline-block;
+    width:35px;
+    height: 35px;
+    background: red;
+    border-radius: 50%;
+    margin-right: 22px;
+    text-align: center;
+    line-height: 35px;
+    border: 1px solid black;
+    outline: 2px solid red;
+    transition: .3s;
+}
+.social-icons a:hover{
+    transform: translateY(-10px);
+}
+.social-icons a i{
+    color: white
+}
+.profile-img{
+    flex-shrink: 0;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    box-shadow: 0 8px 20px rgba(0, 0,0,1.5);
+    border: 5px solid red;
+    overflow: hidden;
+    margin-left: 250px;
+}
+.profile-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
